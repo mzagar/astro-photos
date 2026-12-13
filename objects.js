@@ -187,5 +187,50 @@ window.OBJECTS = {
     about_hr:
       "Mjesec je jedini drugi svijet po kojem su ljudi hodali i plimno je zaključan, pa uvijek vidimo istu stranu. Najvjerojatnije je nastao kad je tijelo veličine Marsa udarilo u mladu Zemlju prije oko 4,5 milijardi godina i izbacilo krhotine u orbitu.",
     facts_hr: [["Udaljenost", "≈384 400 km (1,3 svjetlosne sekunde)"], ["Promjer", "3 475 km"], ["Starost", "≈4,5 milijardi godina"], ["Tip", "Prirodni satelit"]]
-  }
+  },
+
+  "m97-owl": {
+    title: "M97, the Owl Nebula",
+    title_hr: "M97, maglica Sova",
+    about:
+      "A planetary nebula about 2,600 light years away, the dying shell of a Sun-like star. Two darker cavities inside the glow line up like a pair of eyes, which is where the name comes from.",
+    about_hr:
+      "Planetarna maglica udaljena oko 2.600 svjetlosnih godina, ljuska koju je odbacila zvijezda slična Suncu. Dvije tamnije šupljine u sjaju poredane su kao oči, po čemu je i dobila ime.",
+    facts: [["Distance", "≈2,600 light years"], ["Type", "Planetary nebula"], ["Age", "≈8,000 years"], ["Constellation", "Ursa Major"]],
+    facts_hr: [["Udaljenost", "≈2 600 svjetlosnih godina"], ["Tip", "Planetarna maglica"], ["Starost", "≈8 000 godina"], ["Zviježđe", "Veliki medvjed"]],
+    wiki: "https://en.wikipedia.org/wiki/Owl_Nebula"
+  },
+  "ngc2244-rosette": {
+    title: "NGC 2244 and the Rosette Nebula",
+    title_hr: "NGC 2244 i maglica Rozeta",
+    about:
+      "A young open cluster sitting in the middle of a huge emission nebula, about 5,200 light years away. The cluster's hot stars are what make the hydrogen glow, and their wind has blown a hollow in the middle of the cloud.",
+    about_hr:
+      "Mladi otvoreni skup u središtu goleme emisijske maglice, udaljen oko 5.200 svjetlosnih godina. Vruće zvijezde skupa čine da vodik svijetli, a njihov vjetar izdubio je šupljinu u sredini oblaka.",
+    facts: [["Distance", "≈5,200 light years"], ["Type", "Open cluster and emission nebula"], ["Diameter", "≈130 light years"], ["Constellation", "Monoceros"]],
+    facts_hr: [["Udaljenost", "≈5 200 svjetlosnih godina"], ["Tip", "Otvoreni skup i emisijska maglica"], ["Promjer", "≈130 svjetlosnih godina"], ["Zviježđe", "Jednorog"]],
+    wiki: "https://en.wikipedia.org/wiki/Rosette_Nebula"
+  },
+  "ngc2264-christmas-tree": {
+    title: "NGC 2264, the Christmas Tree Cluster",
+    title_hr: "NGC 2264, skup Božićno drvce",
+    about:
+      "A young cluster about 2,700 light years away, with the dark Cone Nebula standing at its base. The bright stars are only a few million years old and are still clearing the gas they formed from.",
+    about_hr:
+      "Mladi skup udaljen oko 2.700 svjetlosnih godina, s tamnom maglicom Stožac u podnožju. Sjajne zvijezde stare su tek nekoliko milijuna godina i još uvijek čiste plin iz kojeg su nastale.",
+    facts: [["Distance", "≈2,700 light years"], ["Type", "Open cluster and nebula"], ["Age", "≈5 million years"], ["Constellation", "Monoceros"]],
+    facts_hr: [["Udaljenost", "≈2 700 svjetlosnih godina"], ["Tip", "Otvoreni skup i maglica"], ["Starost", "≈5 milijuna godina"], ["Zviježđe", "Jednorog"]],
+    wiki: "https://en.wikipedia.org/wiki/NGC_2264"
+  },
+  "ngc2903": {
+    title: "NGC 2903, a barred spiral in Leo",
+    title_hr: "NGC 2903, prečkasta spirala u Lavu",
+    about:
+      "A bright barred spiral about 30 million light years away, easily visible in small telescopes and yet missing from Messier's catalogue. Star formation is packed into the ends of its bar and into the inner ring.",
+    about_hr:
+      "Sjajna prečkasta spirala udaljena oko 30 milijuna svjetlosnih godina, lako vidljiva u malim teleskopima, a ipak izostavljena iz Messierova kataloga. Zvijezde nastaju u krajevima prečke i u unutarnjem prstenu.",
+    facts: [["Distance", "≈30 million light years"], ["Type", "Barred spiral (SB(s)d)"], ["Width", "≈80,000 light years"], ["Constellation", "Leo"]],
+    facts_hr: [["Udaljenost", "≈30 milijuna svjetlosnih godina"], ["Tip", "Prečkasta spirala (SB(s)d)"], ["Širina", "≈80 000 svjetlosnih godina"], ["Zviježđe", "Lav"]],
+    wiki: "https://en.wikipedia.org/wiki/NGC_2903"
+  },
 };
