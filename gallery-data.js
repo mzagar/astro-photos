@@ -847,6 +847,24 @@ window.GALLERY_DATA = {
       "height": 640
     },
     {
+      "file": "photos/2026-12-12-m31-andromeda-51m-mosaic-app.jpg",
+      "view": "photos/view/2026-12-12-m31-andromeda-51m-mosaic-app.jpg",
+      "thumb": "photos/thumbs/2026-12-12-m31-andromeda-51m-mosaic-app.jpg",
+      "title": "M31, Andromeda Galaxy",
+      "title_hr": "M31, galaksija Andromeda",
+      "date": "2026-12-12",
+      "time": "22:29",
+      "rank": 0,
+      "caption": "Stacked from the telescope's 16-bit FITS.",
+      "caption_hr": "Ista složena snimka iz 16-bitnog FITS-a.",
+      "object": "m31-andromeda",
+      "group": "m31-andromeda-2026-12-12",
+      "integration": 51.0,
+      "variant": "mosaic app",
+      "width": 360,
+      "height": 640
+    },
+    {
       "file": "photos/2026-12-12-m31-andromeda-51m-mosaic.jpg",
       "view": "photos/view/2026-12-12-m31-andromeda-51m-mosaic.jpg",
       "thumb": "photos/thumbs/2026-12-12-m31-andromeda-51m-mosaic.jpg",
@@ -865,6 +883,24 @@ window.GALLERY_DATA = {
       "height": 640
     },
     {
+      "file": "photos/2026-12-12-ngc2244-rosette-63m-app.jpg",
+      "view": "photos/view/2026-12-12-ngc2244-rosette-63m-app.jpg",
+      "thumb": "photos/thumbs/2026-12-12-ngc2244-rosette-63m-app.jpg",
+      "title": "NGC 2244, Rosette Nebula",
+      "title_hr": "NGC 2244, maglica Rozeta",
+      "date": "2026-12-12",
+      "time": "23:49",
+      "rank": 0,
+      "caption": "Stacked from the telescope's 16-bit FITS.",
+      "caption_hr": "Ista složena snimka iz 16-bitnog FITS-a.",
+      "object": "ngc2244-rosette",
+      "group": "ngc2244-rosette-2026-12-12",
+      "integration": 63.0,
+      "variant": "app",
+      "width": 480,
+      "height": 640
+    },
+    {
       "file": "photos/2026-12-12-ngc2244-rosette-63m.jpg",
       "view": "photos/view/2026-12-12-ngc2244-rosette-63m.jpg",
       "thumb": "photos/thumbs/2026-12-12-ngc2244-rosette-63m.jpg",
@@ -879,8 +915,26 @@ window.GALLERY_DATA = {
       "group": "ngc2244-rosette-2026-12-12",
       "integration": 63.0,
       "variant": "",
-      "width": 640,
-      "height": 360
+      "width": 360,
+      "height": 640
+    },
+    {
+      "file": "photos/2026-12-13-ic434-horsehead-64m-app.jpg",
+      "view": "photos/view/2026-12-13-ic434-horsehead-64m-app.jpg",
+      "thumb": "photos/thumbs/2026-12-13-ic434-horsehead-64m-app.jpg",
+      "title": "IC 434, Horsehead Nebula",
+      "title_hr": "IC 434, maglica Konjska glava",
+      "date": "2026-12-13",
+      "time": "01:19",
+      "rank": 0,
+      "caption": "Stacked from the telescope's 16-bit FITS.",
+      "caption_hr": "Ista složena snimka iz 16-bitnog FITS-a.",
+      "object": "ic434-horsehead",
+      "group": "ic434-horsehead-2026-12-13",
+      "integration": 64.0,
+      "variant": "app",
+      "width": 480,
+      "height": 640
     },
     {
       "file": "photos/2026-12-13-ic434-horsehead-64m.jpg",
@@ -897,8 +951,26 @@ window.GALLERY_DATA = {
       "group": "ic434-horsehead-2026-12-13",
       "integration": 64.0,
       "variant": "",
-      "width": 640,
-      "height": 360
+      "width": 360,
+      "height": 640
+    },
+    {
+      "file": "photos/2026-12-13-ic443-jellyfish-48-5m-app.jpg",
+      "view": "photos/view/2026-12-13-ic443-jellyfish-48-5m-app.jpg",
+      "thumb": "photos/thumbs/2026-12-13-ic443-jellyfish-48-5m-app.jpg",
+      "title": "IC 443, Jellyfish Nebula",
+      "title_hr": "IC 443, maglica Meduza",
+      "date": "2026-12-13",
+      "time": "02:19",
+      "rank": 0,
+      "caption": "Stacked from the telescope's 16-bit FITS.",
+      "caption_hr": "Ista složena snimka iz 16-bitnog FITS-a.",
+      "object": "ic443-jellyfish",
+      "group": "ic443-jellyfish-2026-12-13",
+      "integration": 48.5,
+      "variant": "app",
+      "width": 480,
+      "height": 640
     },
     {
       "file": "photos/2026-12-13-ic443-jellyfish-48-5m.jpg",
@@ -915,8 +987,62 @@ window.GALLERY_DATA = {
       "group": "ic443-jellyfish-2026-12-13",
       "integration": 48.5,
       "variant": "",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "file": "photos/2026-12-13-m51-whirlpool-34-5m.jpg",
+      "view": "photos/view/2026-12-13-m51-whirlpool-34-5m.jpg",
+      "thumb": "photos/thumbs/2026-12-13-m51-whirlpool-34-5m.jpg",
+      "title": "M51, the Whirlpool Galaxy",
+      "title_hr": "M51, galaksija Vrtlog",
+      "date": "2026-12-13",
+      "time": "06:49",
+      "rank": 0,
+      "caption": "34 min of integration · the Whirlpool with its companion NGC 5195 · captured 13 Dec 2026, 06:49.",
+      "caption_hr": "34 min integracije · Vrtlog s pratiocem NGC 5195 · snimljeno 13. 12. 2026. u 06:49.",
+      "object": "m51-whirlpool",
+      "group": "m51-whirlpool-2026-12-13",
+      "integration": 34.5,
+      "variant": "",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "file": "photos/2026-12-13-m97-owl-27m-app.jpg",
+      "view": "photos/view/2026-12-13-m97-owl-27m-app.jpg",
+      "thumb": "photos/thumbs/2026-12-13-m97-owl-27m-app.jpg",
+      "title": "M97, Owl Nebula",
+      "title_hr": "M97, maglica Sova",
+      "date": "2026-12-13",
+      "time": "05:47",
+      "rank": 0,
+      "caption": "Stacked from the telescope's 16-bit FITS.",
+      "caption_hr": "Ista složena snimka iz 16-bitnog FITS-a.",
+      "object": "m97-owl",
+      "group": "m97-owl-2026-12-13",
+      "integration": 27.0,
+      "variant": "app",
       "width": 640,
-      "height": 360
+      "height": 640
+    },
+    {
+      "file": "photos/2026-12-13-m97-owl-27m-stacked.jpg",
+      "view": "photos/view/2026-12-13-m97-owl-27m-stacked.jpg",
+      "thumb": "photos/thumbs/2026-12-13-m97-owl-27m-stacked.jpg",
+      "title": "M97, Owl Nebula",
+      "title_hr": "M97, maglica Sova",
+      "date": "2026-12-13",
+      "time": "05:47",
+      "rank": 0,
+      "caption": "The same stack straight from the telescope, before the app's AI enhancement · captured 13 Dec 2026, 05:47.",
+      "caption_hr": "Ista složena snimka ravno s teleskopa, prije AI obrade u aplikaciji · snimljeno 13. 12. 2026. u 05:47.",
+      "object": "m97-owl",
+      "group": "m97-owl-2026-12-13",
+      "integration": 27.0,
+      "variant": "stacked",
+      "width": 360,
+      "height": 640
     },
     {
       "file": "photos/2026-12-13-m97-owl-27m.jpg",
@@ -933,8 +1059,26 @@ window.GALLERY_DATA = {
       "group": "m97-owl-2026-12-13",
       "integration": 27.0,
       "variant": "",
-      "width": 640,
-      "height": 360
+      "width": 360,
+      "height": 640
+    },
+    {
+      "file": "photos/2026-12-13-ngc2264-christmas-tree-62-5m-app.jpg",
+      "view": "photos/view/2026-12-13-ngc2264-christmas-tree-62-5m-app.jpg",
+      "thumb": "photos/thumbs/2026-12-13-ngc2264-christmas-tree-62-5m-app.jpg",
+      "title": "NGC 2264, Christmas Tree Cluster",
+      "title_hr": "NGC 2264, skup Božićno drvce",
+      "date": "2026-12-13",
+      "time": "03:39",
+      "rank": 0,
+      "caption": "Stacked from the telescope's 16-bit FITS.",
+      "caption_hr": "Ista složena snimka iz 16-bitnog FITS-a.",
+      "object": "ngc2264-christmas-tree",
+      "group": "ngc2264-christmas-tree-2026-12-13",
+      "integration": 62.5,
+      "variant": "app",
+      "width": 426,
+      "height": 640
     },
     {
       "file": "photos/2026-12-13-ngc2264-christmas-tree-62-5m.jpg",
@@ -951,8 +1095,26 @@ window.GALLERY_DATA = {
       "group": "ngc2264-christmas-tree-2026-12-13",
       "integration": 62.5,
       "variant": "",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "file": "photos/2026-12-13-ngc2903-63m-app.jpg",
+      "view": "photos/view/2026-12-13-ngc2903-63m-app.jpg",
+      "thumb": "photos/thumbs/2026-12-13-ngc2903-63m-app.jpg",
+      "title": "NGC 2903, barred spiral",
+      "title_hr": "NGC 2903, prečkasta spirala",
+      "date": "2026-12-13",
+      "time": "05:00",
+      "rank": 0,
+      "caption": "Stacked from the telescope's 16-bit FITS.",
+      "caption_hr": "Ista složena snimka iz 16-bitnog FITS-a.",
+      "object": "ngc2903",
+      "group": "ngc2903-2026-12-13",
+      "integration": 63.0,
+      "variant": "app",
       "width": 640,
-      "height": 360
+      "height": 640
     },
     {
       "file": "photos/2026-12-13-ngc2903-63m.jpg",
@@ -969,8 +1131,8 @@ window.GALLERY_DATA = {
       "group": "ngc2903-2026-12-13",
       "integration": 63.0,
       "variant": "",
-      "width": 640,
-      "height": 360
+      "width": 360,
+      "height": 640
     }
   ]
 };

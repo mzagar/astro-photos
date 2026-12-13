@@ -492,7 +492,8 @@ if (solarIdx >= 0) {
 
 /* same integration, different crop (M27 pair) */
 const pairIndex = sortedGroups.findIndex((v) => v.length > 1 && v[0].integration &&
-  v.every((p) => p.integration === v[0].integration && p.variant));
+  v.every((p) => p.integration === v[0].integration && p.variant) &&
+  v.some((p) => p.variant === 'crop'));
 if (pairIndex >= 0) {
   const chipsOf = (cap) => {
     const box = variantsBox(cap);

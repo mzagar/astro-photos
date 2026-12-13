@@ -233,4 +233,18 @@ window.OBJECTS = {
     facts_hr: [["Udaljenost", "≈30 milijuna svjetlosnih godina"], ["Tip", "Prečkasta spirala (SB(s)d)"], ["Širina", "≈80 000 svjetlosnih godina"], ["Zviježđe", "Lav"]],
     wiki: "https://en.wikipedia.org/wiki/NGC_2903"
   },
+
+  "m51-whirlpool": {
+    title: "M51, the Whirlpool Galaxy",
+    title_hr: "M51, galaksija Vrtlog",
+    about:
+      "A grand-design spiral caught in the middle of a collision with the smaller galaxy NGC 5195, about 31 million light years away. The encounter has pulled one arm open and set off star formation along the spiral.",
+    about_hr:
+      "Velika spiralna galaksija u sudaru s manjom NGC 5195, udaljena oko 31 milijun svjetlosnih godina. Sudar je jedan krak otvorio i pokrenuo nastanak zvijezda duž spirale.",
+    facts: [["Distance", "≈31 million light years"], ["Type", "Interacting spiral (SA(s)bc)"],
+            ["Width", "≈76,000 light years"], ["Constellation", "Canes Venatici"]],
+    facts_hr: [["Udaljenost", "≈31 milijun svjetlosnih godina"], ["Tip", "Spirala u sudaru (SA(s)bc)"],
+               ["Širina", "≈76 000 svjetlosnih godina"], ["Zviježđe", "Lovački psi"]],
+    wiki: "https://en.wikipedia.org/wiki/Whirlpool_Galaxy"
+  },
 };
