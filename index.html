@@ -817,6 +817,19 @@
           .join(' · ');
       }
 
+      /* "2026-12-13" -> "13 Dec" / "13. 12." */
+      function shortDate(value) {
+        var parts = String(value || '').split('-');
+        if (parts.length !== 3) return String(value || '');
+        var day = Number(parts[2]);
+        var month = Number(parts[1]) - 1;
+        var months = strings().months;
+        if (Array.isArray(months) && months[month]) {
+          return lang === 'en' ? day + ' ' + months[month] : day + '. ' + (month + 1) + '.';
+        }
+        return day + '.' + (month + 1) + '.';
+      }
+
       /* "1x" before "2x" before "10x", not alphabetical. */
       function compareLabels(a, b) {
         var na = /^(\d+(?:\.\d+)?)/.exec(a);
@@ -845,6 +858,13 @@
         var out = Array.from(byKey.values());
         out.forEach(function (group) {
           group.variants.sort(function (a, b) {
+            // newest night first
+            var byDate = String(b.date || '').localeCompare(String(a.date || ''));
+            if (byDate) return byDate;
+            // the app's own AI export is the default rendering
+            var aApp = /(^| )app$/i.test(String(a.variant || ''));
+            var bApp = /(^| )app$/i.test(String(b.variant || ''));
+            if (aApp !== bApp) return aApp ? -1 : 1;
             var byIntegration = (b.integration || 0) - (a.integration || 0);
             if (byIntegration) return byIntegration;
             // hand-set quality order (higher rank = better, shown first)
@@ -999,8 +1019,12 @@
         if (group.variants.length > 1) {
           var chips = el('div', 'variants');
           chips.append(el('span', 'label', t('versionsLabel')));
+          var nights = {};
+          group.variants.forEach(function (variant) { nights[variant.date] = true; });
+          var multiNight = Object.keys(nights).length > 1;
           group.variants.forEach(function (variant, index) {
             var chipLabel = variantLabel(variant) || variant.date || 'version';
+            if (multiNight && variant.date) chipLabel = shortDate(variant.date) + ' · ' + chipLabel;
             var chip = el('button', '', chipLabel);
             chip.type = 'button';
             chip.setAttribute('aria-pressed', index === variantIndex ? 'true' : 'false');

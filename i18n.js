@@ -32,6 +32,7 @@ window.I18N = {
       empty: "No photos yet. Drop exports into masters/ and run scripts/build_gallery.py.",
       versions: function (n) { return n + " versions"; },
       versionsLabel: "Versions",
+      months: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
       hintZoom: "Click the image for full size and zoom",
       hintSwitch: "switch version above",
       aboutTitle: "About {name}",
@@ -68,6 +69,7 @@ window.I18N = {
         return n + " verzija";
       },
       versionsLabel: "Verzije",
+      months: ["sij","velj","ožu","tra","svi","lip","srp","kol","ruj","lis","stu","pro"],
       hintZoom: "Klikni snimku za punu veličinu i zumiranje",
       hintSwitch: "promijeni verziju iznad",
       aboutTitle: "O objektu: {name}",

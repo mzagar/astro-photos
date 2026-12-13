@@ -302,6 +302,11 @@ data.photos.forEach((p) => {
   byGroup.get(k).push(p);
 });
 byGroup.forEach((v) => v.sort((a, b) => {
+  const byDate = String(b.date || '').localeCompare(String(a.date || ''));
+  if (byDate) return byDate;
+  const aApp = /(^| )app$/i.test(String(a.variant || ''));
+  const bApp = /(^| )app$/i.test(String(b.variant || ''));
+  if (aApp !== bApp) return aApp ? -1 : 1;
   const byIntegration = (b.integration || 0) - (a.integration || 0);
   if (byIntegration) return byIntegration;
   const byRank = (b.rank || 0) - (a.rank || 0);
@@ -346,8 +351,14 @@ check('only multi-version cards carry a badge', allCards.every((c, i) => {
   const groups = deepGroups.concat(solarGroups);
   return groups[i].length > 1 ? Boolean(badge && /versions$/.test(badge.textContent)) : !badge;
 }));
-check('cover is the longest integration', groupList.every((v) => v.length < 2 ||
-  (v[0].integration || 0) === Math.max(...v.map((p) => p.integration || 0))));
+check('cover comes from the newest night', groupList.every((v) => v.length < 2 ||
+  String(v[0].date) === v.map((p) => String(p.date)).sort().pop()));
+check('cover prefers the app export on that night', groupList.every((v) => {
+  if (v.length < 2) return true;
+  const sameNight = v.filter((p) => p.date === v[0].date);
+  const appOnes = sameNight.filter((p) => /(^| )app$/i.test(String(p.variant || '')));
+  return appOnes.length === 0 || appOnes.includes(v[0]);
+}));
 const keyOf = (p) => String(p.date || '') + ' ' + String(p.time || '');
 const cardKeys = allCards.map((c) => {
   const title = c.children[1].children[0].textContent;
@@ -480,15 +491,22 @@ check('scroll lock released', !real.body.classList.contains('locked'));
 const solarIdx = sortedGroups.findIndex((v) => categoryOf(v[0]) === 'solar');
 if (solarIdx >= 0) {
   allCards[solarIdx].dispatch('click', {});
-  const before = real.tree['#lb-img'].src;
   real.document.dispatch('keydown', { key: 'ArrowRight' });
-  const after = real.tree['#lb-img'].src;
+  const afterSolar = real.tree['#lb-img'].src;
   const solarFiles = solarGroups.map((v) => v[0].view);
   check('stepping from the solar section stays in solar',
-    solarFiles.includes(after), after);
-  check('stepping changed the photo', before !== after, before + ' -> ' + after);
+    solarFiles.includes(afterSolar), afterSolar);
   real.document.dispatch('keydown', { key: 'Escape' });
 }
+
+allCards[0].dispatch('click', {});
+const deepBefore = real.tree['#lb-img'].src;
+real.document.dispatch('keydown', { key: 'ArrowRight' });
+const deepAfter = real.tree['#lb-img'].src;
+check('stepping in the deep-sky grid moves to the next object',
+  deepBefore !== deepAfter && deepGroups.map((v) => v[0].view).includes(deepAfter),
+  deepBefore + ' -> ' + deepAfter);
+real.document.dispatch('keydown', { key: 'Escape' });
 
 /* same integration, different crop (M27 pair) */
 const pairIndex = sortedGroups.findIndex((v) => v.length > 1 && v[0].integration &&
@@ -564,7 +582,10 @@ check('lightbox opens on the cover (longest) exposure', syn.tree['#lb-img'].src 
 
 let box = variantsBox(syn.lbCaption);
 check('exposure chips are offered', box !== null && box.children.length === 3, box && box.children.length);
-check('chip labels show durations', box && box.children[1].textContent === '1 h 37 min' && box.children[2].textContent === '6 min',
+check('chip labels show the date and the duration',
+  box && box.children[1].textContent.includes('1 h 37 min') &&
+  box.children[2].textContent.includes('6 min') &&
+  /\d/.test(box.children[1].textContent.slice(0, 6)),
   box && box.children.map((c) => c.textContent).join(','));
 check('longest exposure is marked as active', box && box.children[1].attrs['aria-pressed'] === 'true');
 

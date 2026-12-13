@@ -322,7 +322,7 @@ def main() -> None:
                 "caption": previous.get("caption", ""),
                 "caption_hr": previous.get("caption_hr", ""),
                 "object": slugify(default_title),
-                "group": f"{slugify(default_title)}-{date}" if date else slugify(default_title),
+                "group": slugify(default_title),
                 "integration": integration,
                 "variant": variant,
                 "width": width,
